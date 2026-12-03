@@ -88,11 +88,10 @@ Popular payment methods.
 Sales trends across different days.
 🚀 Skills Demonstrated
 
+
 Power BI • DAX • Power Query • Excel • Data Cleaning • Data Transformation • Data Visualization • KPI Development • Business Intelligence • Data Analysis
 
-👨‍💻 Author
-
-Prasanna Bakal
+👨‍💻 Author: Prasanna Bakal
 
 AI & Data Science Engineering | Data Analytics | Machine Learning
 
